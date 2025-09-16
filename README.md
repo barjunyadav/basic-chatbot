@@ -1,0 +1,1 @@
+A basic chatbot is a simple rule-based program designed to simulate conversation with a user. It responds to predefined inputs (like greetings or questions) with predefined replies. It’s an introductory way to understand how chat systems work.
